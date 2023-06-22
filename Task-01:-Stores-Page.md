@@ -5,7 +5,7 @@ Create a page that allows users to see a list of the current stores.
 - All stores are shown, regardless of if they are enabled
 - Stores should be ordered by their name
 - Page should be available in the navigation menu
-- Users should be told if the page is still loading
+- Admins should be told if the page is still loading
 
 ## Resources
 - [ASP.NET Core Blazor dependency injection | Microsoft Learn](https://learn.microsoft.com/en-us/aspnet/core/blazor/fundamentals/dependency-injection?view=aspnetcore-7.0#request-a-service-in-a-component)
