@@ -1,5 +1,7 @@
 Create a page that allows admins to see a list of the current store users.
 
+[[images/task06-users.png]]
+
 ## Requirements
 - Show all user details in a table
 - All users are shown, regardless of if they are enabled

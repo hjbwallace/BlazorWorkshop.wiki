@@ -1,5 +1,7 @@
 Add a filter to the users page so that an admin can filter the users by name and/or store.
 
+[[images/task08-users.png]]
+
 ## Requirements
 - Admin can filter the users by name and/or store
 - Search should allow partial store name matches

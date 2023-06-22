@@ -1,5 +1,7 @@
 Add a filter to the stores page so that an admin can filter the stores by name.
 
+[[images/task05-stores.png]]
+
 ## Requirements
 - User can filter the stores by name 
 - Search should allow partial store name matches

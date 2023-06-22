@@ -1,5 +1,8 @@
 Create a page that allows admins to update existing stores.
 
+[[images/task03-stores.png]]
+[[images/task03-editstore.png]]
+
 ## Requirements
 - Admin can enter all details for a store (except ID)
 - Name, Email and Address are all required for a store

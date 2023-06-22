@@ -1,5 +1,7 @@
 Create a page that allows admins to create a new store.
 
+[[images/task02-createstore.png]]
+
 ## Requirements
 - Admin can enter all details for a store (except ID)
 - Name, Email and Address are all required for a store

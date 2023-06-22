@@ -1,5 +1,9 @@
 Create separate pages that allow admins to create new users, and modify existing users.
 
+[[images/task07-users.png]]
+[[images/task07-createuser.png]]
+[[images/task07-edituser.png]]
+
 ## Requirements
 - Admin can enter all details for a user (except ID)
 - Name and Email are required for a user
