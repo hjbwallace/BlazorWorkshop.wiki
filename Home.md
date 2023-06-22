@@ -12,4 +12,4 @@ Start by having a quick look through the Crash Courses - they will give you a qu
 
 Get your environment setup by following the instructions in [Getting Started](https://github.com/hjbwallace/BlazorWorkshop/wiki/Getting-Started). This will give you an overview of the code that you are provided with and how to run it.
 
-When you are ready to get building, jump to [Task 01](https://github.com/hjbwallace/BlazorWorkshop/wiki/Task-01:-Stores-Page) and start coding!
+When you are ready to get building, jump to [Task 01](https://github.com/hjbwallace/BlazorWorkshop/wiki/Task-01-%E2%80%90-Stores-Page) and start coding!
