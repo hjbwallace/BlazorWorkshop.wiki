@@ -1,5 +1,7 @@
 Create a page that allows users to see a list of the current stores.
 
+[[images/task01-stores.png]]
+
 ## Requirements
 - Show all store details in a table
 - All stores are shown, regardless of if they are enabled
