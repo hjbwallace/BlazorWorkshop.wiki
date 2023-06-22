@@ -1,4 +1,4 @@
-Create a page that allows users to create a new store.
+Create a page that allows admins to create a new store.
 
 ## Requirements
 - Admin can enter all details for a store (except ID)
