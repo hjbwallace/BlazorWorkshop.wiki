@@ -19,7 +19,7 @@ You can navigate to different pages in a couple of different ways
 ```
 @inject NavigationManager NavigationManager
 
-<button @onclick="() => NavigationManager.NavigateTo("/home")">Go Home</button>
+<button @onclick="@(() => NavigationManager.NavigateTo("/home"))">Go Home</button>
 ```
 
 ### Force Navigation
